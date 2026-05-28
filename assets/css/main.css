@@ -48,6 +48,10 @@ div .alert {
   background-blend-mode: multiply;
 }
 
+.site-header-overlay {
+  background: rgba(0, 0, 0, 0.45);
+}
+
 nav .site-logo {
   width: 200px;
 }
