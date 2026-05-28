@@ -46,12 +46,12 @@ graph TD
 
     TI["⚔️ TECNO-IMPERIALISME\nHegemonia EUA / Big Tech"]
     TI --> CMD["💣 Complex Militar-Industrial Dataficate\nMeta · Palantir · OpenAI = exèrcit EUA\nProject Maven: drons + IA\nGaza com laboratori necropolitic\n― Amadeu ―"]
-    TI --> CD["🧠 Colonialisme de Dades\nData Grab: captura colonial\nMent com utilitat econòmica\n'Intel·ligència com l'electricitat' — Altman\nInjustícia epistèmica i cognitiva\n― Couldry ―"]
+    TI --> CD["🧠 Colonialisme de Dades + Cognitiu\nData Grab: captura colonial\nMent com utilitat econòmica\n'Intel·ligència com l'electricitat' — Altman\nInjustícia epistèmica i cognitiva\nGuerra cognitiva: EUA actor principal\n― Couldry / Rocha ―"]
     TI --> IND["🔌 Infraestructura de Dependència\nCloud: 70% AWS · Azure · Google\nCables submarines com arma geopolítica\nGoverns han delegat sobirania de dades\n― Xiong ―"]
 
     GEO --> XC["🇨🇳 Model Xinès Híbrid\nEstat + Mercat + Societat\nSobirania = drets col·lectius\nPropietat col·lectiva de la terra\nPla quinquennal com missió nacional\nObligacions socials de les empreses\n― Yu Hong ―"]
 
-    XC --> BR["📊 Índex Sobirania Digital BRICS\nXina: avançada ✓\nRússia: millora post-sancions ✓\nÍndia: STEM fort, política feble ⚠\nBrasil: DataPrev com esperança ⚠\nSud Àfrica: lleis sense execució ✗\nEuropa: 'not doing much' ✗\n― Xiong ―"]
+    XC --> BR["📊 Índex Sobirania Digital\n4 Nivells: Hardware · Software · Cognició · Governança\nFungibilitat: dependència en 1 nivell = palanca en tots\nXina: avançada ✓\nUE: sobirania regulatòria col·lectiva ✓⚠\nRússia: governança compensa infraestructura ✓\nÍndia: STEM fort, política feble ⚠\nBrasil: DataPrev com esperança ⚠\nEUA: NO al podi — no pot governar les seves Big Tech ✗\n― Xiong / Rocha ―"]
 
     BR --> DIL["🔀 Dilema Global\nEsteneu-vos als EUA + espionatge massiu\nO negocieu amb la Xina\nO construïu sobirania local"]
 
@@ -67,6 +67,8 @@ graph TD
 
     SP -.->|"Tensió: estat vs. comunitat\nfins on confiem en els estats?"| BR
     IAP -.->|"alternativa concreta\nal model tancat EUA"| CD
+
+    CD --> LANG["🗣️ Sobirania Lingüística\nIA en paradigmes no-natius\n= exportació de cognició aliena\nNo és traducció: és estructura epistèmica\nTelugu ≠ anglès en categories gramaticals\n― Chandra ―"]
 
     XC -.->|"propietat col·lectiva\nde la terra → dades"| MAT["🏗️ Precondicions Materials\nLa terra col·lectiva = base del model xinès\nCables + data centers = 'terra' digital\nOccident no pot replicar sense\nabandonar la propietat privada\n― Yu Hong / Xiong ―"]
     IND -.->|"qui controla la\ninfraest. controla les dades"| MAT
@@ -89,6 +91,7 @@ graph TD
     style IAP fill:#1a2e3a,stroke:#1abc9c,color:#eee
     style MAT fill:#2e2a1a,stroke:#e67e22,color:#eee
     style COMM fill:#1a2e1a,stroke:#27ae60,color:#eee,stroke-dasharray:5 5
+    style LANG fill:#2e1a2e,stroke:#8e44ad,color:#eee
 ```
 
 ---
@@ -134,6 +137,7 @@ graph TD
 - La narrativa dominant redueix la ment a una utilitat econòmica: *"Intel·ligència com l'aigua i l'electricitat"* — Sam Altman. **La resistència ha de ser a aquesta idea.**
 - Riscos concrets: IA a les universitats sense evidència, pèrdua de coneixement institucional, amenaça a la cultura científica.
 - La solució no és eficiència sinó posar les persones al centre.
+- La guerra cognitiva és el nivell més profund d'aquest ordre de captura: els EUA utilitzen sistemàticament la tecnologia per modelar doctrines, imaginaris estratègics i marcs epistèmics globals en favor dels seus interessos — el que Rocha anomena el nivell de **cognició** de la dominació tecnològica.
 
 **Renata Ávila:**
 - Ja no és colonialisme: és **conquesta directa**, apropiació total de recursos sense promesa d'un futur inclusiu.
@@ -217,17 +221,49 @@ Però el model xinès, ofert com a alternativa, genera la seva pròpia fricció:
 
 **El dilema binari:** o s'accepta la Big Tech nord-americana (amb espionatge massiu) o es negocia amb la Xina. La sobirania local és la tercera via que falta construir.
 
+> **Nota metodològica** (Rocha, sessió 17:30h): el *Digital Sovereignty Index* desglossa la sobirania en quatre nivells jerarquitzats — Hardware, Software, Cognició i Governança — i demostra que la dependència en qualsevol d'ells es converteix en palanca de pressió en tots els altres (**fungibilitat del poder**). Els EUA, paradoxalment, **no estan al podi de la sobirania digital**: dominen els nivells 1-3 però fallen en el nivell 4 perquè no poden governar les seves pròpies Big Tech.
+
 ---
 
-### 17:30h — Kiran Chandra + Isabela Rocha
+### 17:30h — Kiran Chandra (Free Software Movement of India) + Isabela Rocha (UnB)
 *Sobirania tecnològica al Sud Global: Índia i Brasil*
 
-- La *Magnifica Humanitas* (encíclica del Papa Lleó XIV sobre IA, maig 2026) s'ha publicat en la mateixa data que l'encíclica de Lleó XIII sobre la revolució industrial. El concepte de doble revolució és un eco.
-- La neoliberalització dels estats ha delegat el control de la infraestructura (núvol) a les Big Tech.
-- **Tensió central del dia**: fins a quin punt donem als estats la tutela dels valors col·lectius? Com s'autoregula per no convertir-se en autocràcia?
-- *"Podem actuar en allò global des d'allò local, més enllà de l'estat."* — Ávila
-- La propietat de la terra i l'explicitació de l'interès públic han estat clau per sostenir el model híbrid xinès.
-- L'apropiació de la infraestructura d'internet **és possible**.
+**Kiran Chandra — Sobirania Lingüística i Cognitiva**
+
+- La tecnologia ha de desenvolupar-se en el **llenguatge del lloc** per ser sobirana. Si no, hi haurà sempre un gap d'inclusió estructural.
+- La sobirania inclusiva no s'assoleix si la intel·ligència s'és construïda principalment sobre paradigmes no-natius o marcs lingüístics monolítics.
+- Construir una IA multilingüe i culturalment conscient **no és un problema de traducció**: és un problema de cognició. L'anglès té veu activa i passiva; el telugu no. Les estructures temporals varien radicalment entre llengües. La IA entrenada en anglès porta inscrites les estructures cognitives de l'anglès — exportar-la és exportar un marc epistemològic, no només una eina.
+- *"Tota forma textual és una representació limitada del llenguatge, amb molts matisos que es perden."*
+- Estem en transició: **intel·ligència humana sola → computacional sola → enteniment comú** entre ambdues.
+- Construir una internet d'impacte social al Sud Global requereix implicació comunitària cap als béns comuns i treball voluntari. El context és radicalment diferent del Nord Global: gran part de la població treballa al sector agrari, hi ha problemes tan bàsics com electrocucions. Les solucions d'IA per al Sud Global sovint no pensen en aquests problemes reals.
+- Referència: **Viswam.ai data license** com a model de llicència de dades per al Sud Global.
+
+---
+
+**Isabela Rocha (UnB) — Els Quatre Nivells de Dominació Tecnològica**
+
+Rocha proposa un marc analític de quatre nivells per mesurar la sobirania digital. La clau estratègica és la **fungibilitat del poder** (Rael, 2022): la dependència en un nivell es converteix en palanca de pressió en tots els altres.
+
+| Nivell | Contingut |
+|--------|-----------|
+| **1. Hardware** | Infraestructures materials: xarxes, data centers, satèl·lits, maquinari de defensa, inputs energètics |
+| **2. Software** | Sistemes operatius, cloud i middleware, aplicacions crítiques, estàndards i protocols |
+| **3. Cognició** | Doctrines, comunitats d'experts, pipelines de formació, imaginaris estratègics i infraestructures epistèmiques |
+| **4. Governança** | Arquitectures institucionals, legals i polítiques: lleis, regulació, normes de contractació, tractats, mecanismes de supervisió |
+
+**Tres paradigmes mundials (Rocha):**
+- **Xina**: estratègia a llarg termini orientada per l'interès nacional
+- **UE**: exemple fort de sobirania regulatòria col·lectiva — però la sobirania és parcialment supranacional, no purament nacional; la capacitat sobirana queda agrupada dins l'arquitectura institucional del bloc
+- **Rússia**: demostra que poden sorgir pols tecnològics alternatius fora del nucli occidental; la capacitat de governança, la coordinació estratègica i la sobirania cognitiva poden compensar parcialment les asimetries d'infraestructura sota pressió geopolítica
+
+**Troballa central del *Digital Sovereignty Index* v1.0:**
+> Els EUA **no estan al podi** de la sobirania digital — perquè són incapaços de governar les seves pròpies Big Tech.
+
+La dimensió de governança és on els EUA fallen: el capital privat hegemònic no pot ser regulat des de dins del sistema que l'ha creat. Tenir les millors infraestructures (nivell 1) i el software dominant (nivell 2) no és suficient si la governança (nivell 4) cedeix el control a actors privats.
+
+**Guerra Cognitiva:**
+- Els EUA són el principal actor en la **guerra cognitiva** global — l'ús sistemàtic de la tecnologia per modelar doctrines, imaginaris i marcs epistèmics en favor dels interessos nord-americans.
+- Referència: *Beyond Western Cynicism: American Cognitive Warfare through an Anti-Hegemonic Lens*
 
 ---
 
@@ -244,7 +280,10 @@ Però el model xinès, ofert com a alternativa, genera la seva pròpia fricció:
 | 7 | **Els límits ecològics estan absents** de tots els marcs presentats — un punt cec estructural en tota l'anàlisi. El decreixement és inevitable per límits planetaris; ignorar-ho invalida les alternatives proposades. |
 | 8 | **El doble ressò eclesial confirma l'escala del moment** — el 1891 Lleó XIII responia a la revolució industrial amb *Rerum Novarum* (tercera via entre capitalisme i socialisme); el 2026 Lleó XIV respon a la IA amb *Magnifica Humanitas* (preservació de la dignitat humana). La mateixa institució, el mateix gest, cent trenta-cinc anys després. |
 | 9 | **La propietat material és la precondició de la sobirania digital** — el model xinès funciona perquè l'estat és literalment propietari del substrat material: la terra col·lectiva fa possibles les obligacions socials de les empreses i la governança participativa. El mateix principi s'aplica a l'escala digital: cables submarines i data centers són la "terra" de l'economia de dades. Occident no pot replicar el model sense abandonar els valors de propietat privada. |
-| 10 | **Sobirania sense béns comuns és la Lògica del Bosc Fosc** — la sobirania tecnològica pensada únicament en termes d'estats que competeixen entre ells (EUA vs. Xina vs. BRICS) reprodueix exactament la dinàmica que Cixin Liu descriu al *Bosc Fosc*: l'otrament de l'altre com a estratègia de supervivència. La sobirania real ha d'incloure el mutu alisme, la col·laboració i la protecció dels béns comuns — inclosos els ecològics. Lleó XIV ho formula com a protecció de la dignitat humana; el conferenciant participant ho formula com a decreixement amb justícia global. |
+| 10 | **Sobirania sense béns comuns és la Lògica del Bosc Fosc** — la sobirania tecnològica pensada únicament en termes d'estats que competeixen entre ells (EUA vs. Xina vs. BRICS) reprodueix exactament la dinàmica que Cixin Liu descriu al *Bosc Fosc*: l'otrament de l'altre com a estratègia de supervivència. La sobirania real ha d'incloure el mutualisme, la col·laboració i la protecció dels béns comuns — inclosos els ecològics. Lleó XIV ho formula com a protecció de la dignitat humana; el conferenciant participant ho formula com a decreixement amb justícia global. |
+| 11 | **La llengua és infraestructura sobirana** — una IA construïda sobre paradigmes lingüístics no-natius exporta estructures cognitives i epistemològiques alienes. No és un problema de traducció sinó de cognició: llengues com el telugu no tenen les mateixes categories gramaticals que l'anglès. La sobirania tecnològica que ignora la sobirania lingüística és una sobirania incompleta. (Chandra) |
+| 12 | **La fungibilitat del poder explica per què la dependència d'infraestructura importa tant** — la dependència en qualsevol dels quatre nivells (hardware, software, cognició, governança) es converteix en palanca de pressió en tots els altres. Un cable submarí tallat no és només un problema tècnic; és un instrument de coerció diplomàtica. Una dependència de cloud no és només logística; és cessió de sobirania de dades, cognitiva i de governança. (Rocha) |
+| 13 | **Els EUA no estan al podi de la sobirania digital** — dominen la infraestructura i el software globals, però fallen en governança perquè el capital privat hegemònic no pot ser regulat des de dins del sistema que l'ha creat. La seva fortalesa en els nivells 1-3 coexisteix amb una feblesa estructural en el nivell 4. Paradoxalment, el país més poderós tecnològicament és menys sobirà que la Xina o la UE en termes de control efectiu sobre la seva pròpia tecnologia. (Rocha, *Digital Sovereignty Index* v1.0) |
 
 ---
 
@@ -263,3 +302,8 @@ Però el model xinès, ofert com a alternativa, genera la seva pròpia fricció:
 - Cixin Liu — *El Bosc Fosc* (2008), trilogia dels Tres Cossos
 - Papa Lleó XIII — *Rerum Novarum* (1891) — encíclica sobre treball i revolució industrial
 - Ibrahim Traore — entrevista sobre sobirania i democràcia a Burkina Faso (2024)
+- Rocha-Dashicheva, I. et al. — *Digital Sovereignty Index v1.0* → [zenodo.org/records/20277297](https://zenodo.org/records/20277297)
+- Rocha, I. — *The Three Levels of Technological Dominance* → [doi.org/10.5902/2357797595118](https://doi.org/10.5902/2357797595118)
+- Rael, R. (2022) — *Fungibility of Power* (dependència entre nivells de dominació tecnològica)
+- *Beyond Western Cynicism: American Cognitive Warfare through an Anti-Hegemonic Lens* → [doi.org/10.5902/2357797593322](https://doi.org/10.5902/2357797593322)
+- Viswam.ai — Data License for the Global South
