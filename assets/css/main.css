@@ -214,7 +214,7 @@ article div h3 {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
-/* don't double-style code inside a highlight block */
+/* do not double-style code inside a highlight block */
 .post-content .highlight code {
   background: none;
   padding: 0;
