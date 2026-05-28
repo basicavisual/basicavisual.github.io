@@ -210,14 +210,48 @@ Però el model xinès, ofert com a alternativa, genera la seva pròpia fricció:
 4. **Independència de capacitats digitals** (resultat de les anteriors)
 
 **Puntuació BRICS:**
-| País | Estat | Notes |
-|------|-------|-------|
-| Xina | ✓ Avançada | Única amb sobirania relativament completa fora dels EUA |
-| Rússia | ↑ Millorant | Les sancions per Ucraïna la van forçar a construir indústria pròpia |
-| Índia | ⚠ Feble | STEM fort, però Infosys i Tata defugen construir LLMs propis |
-| Brasil | ⚠ En construcció | Capacitat fabril abandonada als 90s; DataPrev i identitat digital com a senyals |
-| Sud Àfrica | ✗ Dependència profunda | Bona legislació sense capacitat d'execució |
-| **Europa** | ✗ "Not doing much" | EuroStack sense finançament clar |
+
+<table style="border-collapse: collapse; text-align: left;">
+  <thead>
+    <tr>
+      <th style="border: 1px solid black; padding: 6px 10px;">País</th>
+      <th style="border: 1px solid black; padding: 6px 10px;">Estat</th>
+      <th style="border: 1px solid black; padding: 6px 10px;">Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">Xina</td>
+      <td style="border: 1px solid black; padding: 6px 10px;">✓ Avançada</td>
+      <td style="border: 1px solid black; padding: 6px 10px;">Única amb sobirania relativament completa fora dels EUA</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">Rússia</td>
+      <td style="border: 1px solid black; padding: 6px 10px;">↑ Millorant</td>
+      <td style="border: 1px solid black; padding: 6px 10px;">Les sancions per Ucraïna la van forçar a construir indústria pròpia</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">Índia</td>
+      <td style="border: 1px solid black; padding: 6px 10px;">⚠ Feble</td>
+      <td style="border: 1px solid black; padding: 6px 10px;">STEM fort, però Infosys i Tata defugen construir LLMs propis</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">Brasil</td>
+      <td style="border: 1px solid black; padding: 6px 10px;">⚠ En construcció</td>
+      <td style="border: 1px solid black; padding: 6px 10px;">Capacitat fabril abandonada als 90s; DataPrev i identitat digital com a senyals</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">Sud Àfrica</td>
+      <td style="border: 1px solid black; padding: 6px 10px;">✗ Dependència profunda</td>
+      <td style="border: 1px solid black; padding: 6px 10px;">Bona legislació sense capacitat d'execució</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>Europa</strong></td>
+      <td style="border: 1px solid black; padding: 6px 10px;">✗ "Not doing much"</td>
+      <td style="border: 1px solid black; padding: 6px 10px;">EuroStack sense finançament clar</td>
+    </tr>
+  </tbody>
+</table>
 
 **El dilema binari:** o s'accepta la Big Tech nord-americana (amb espionatge massiu) o es negocia amb la Xina. La sobirania local és la tercera via que falta construir.
 
@@ -244,12 +278,32 @@ Però el model xinès, ofert com a alternativa, genera la seva pròpia fricció:
 
 Rocha proposa un marc analític de quatre nivells per mesurar la sobirania digital. La clau estratègica és la **fungibilitat del poder** (Rael, 2022): la dependència en un nivell es converteix en palanca de pressió en tots els altres.
 
-| Nivell | Contingut |
-|--------|-----------|
-| **1. Hardware** | Infraestructures materials: xarxes, data centers, satèl·lits, maquinari de defensa, inputs energètics |
-| **2. Software** | Sistemes operatius, cloud i middleware, aplicacions crítiques, estàndards i protocols |
-| **3. Cognició** | Doctrines, comunitats d'experts, pipelines de formació, imaginaris estratègics i infraestructures epistèmiques |
-| **4. Governança** | Arquitectures institucionals, legals i polítiques: lleis, regulació, normes de contractació, tractats, mecanismes de supervisió |
+<table style="border-collapse: collapse; text-align: left;">
+  <thead>
+    <tr>
+      <th style="border: 1px solid black; padding: 6px 10px;">Nivell</th>
+      <th style="border: 1px solid black; padding: 6px 10px;">Contingut</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>1. Hardware</strong></td>
+      <td style="border: 1px solid black; padding: 6px 10px;">Infraestructures materials: xarxes, data centers, satèl·lits, maquinari de defensa, inputs energètics</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>2. Software</strong></td>
+      <td style="border: 1px solid black; padding: 6px 10px;">Sistemes operatius, cloud i middleware, aplicacions crítiques, estàndards i protocols</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>3. Cognició</strong></td>
+      <td style="border: 1px solid black; padding: 6px 10px;">Doctrines, comunitats d'experts, pipelines de formació, imaginaris estratègics i infraestructures epistèmiques</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>4. Governança</strong></td>
+      <td style="border: 1px solid black; padding: 6px 10px;">Arquitectures institucionals, legals i polítiques: lleis, regulació, normes de contractació, tractats, mecanismes de supervisió</td>
+    </tr>
+  </tbody>
+</table>
 
 **Tres paradigmes mundials (Rocha):**
 - **Xina**: estratègia a llarg termini orientada per l'interès nacional
@@ -269,21 +323,68 @@ La dimensió de governança és on els EUA fallen: el capital privat hegemònic 
 
 ## Insights Transversals
 
-| # | Insight |
-|---|---------|
-| 1 | **Tech i geopolítica estan fusionades** — analitzar-les per separat és un error estructural. La revolució de la IA neix dins del canvi geopolític, no en paral·lel. |
-| 2 | **Les dades no són una metàfora de l'or** — literalment són valor, i les Big Tech intencionadament les amaguen dels seus balanços per ocultar l'escala de l'extracció global. |
-| 3 | **L'espai digital = l'espai físic** — quan un país no pot regular el seu espai digital, l'espai físic protesta. (Bangladesh, 2024). |
-| 4 | **El model xinès és una tercera via**, no "capitalisme d'estat": propietat col·lectiva de la terra + obligacions socials integrades a les empreses + governança local participativa. |
-| 5 | **Ara Occident també és colonitzat** — això crea noves possibilitats de solidaritat Nord-Sud que no existien quan només el Sud Global estava afectat. |
-| 6 | **El binari (Big Tech EUA o Xina) és una trampa** — la sobirania real s'ha de construir localment, a escala de ciutat/comunitat, perquè els estats sols no ho faran. |
-| 7 | **Els límits ecològics estan absents** de tots els marcs presentats — un punt cec estructural en tota l'anàlisi. El decreixement és inevitable per límits planetaris; ignorar-ho invalida les alternatives proposades. |
-| 8 | **El doble ressò eclesial confirma l'escala del moment** — el 1891 Lleó XIII responia a la revolució industrial amb *Rerum Novarum* (tercera via entre capitalisme i socialisme); el 2026 Lleó XIV respon a la IA amb *Magnifica Humanitas* (preservació de la dignitat humana). La mateixa institució, el mateix gest, cent trenta-cinc anys després. |
-| 9 | **La propietat material és la precondició de la sobirania digital** — el model xinès funciona perquè l'estat és literalment propietari del substrat material: la terra col·lectiva fa possibles les obligacions socials de les empreses i la governança participativa. El mateix principi s'aplica a l'escala digital: cables submarines i data centers són la "terra" de l'economia de dades. Occident no pot replicar el model sense abandonar els valors de propietat privada. |
-| 10 | **Sobirania sense béns comuns és la Lògica del Bosc Fosc** — la sobirania tecnològica pensada únicament en termes d'estats que competeixen entre ells (EUA vs. Xina vs. BRICS) reprodueix exactament la dinàmica que Cixin Liu descriu al *Bosc Fosc*: l'otrament de l'altre com a estratègia de supervivència. La sobirania real ha d'incloure el mutualisme, la col·laboració i la protecció dels béns comuns — inclosos els ecològics. Lleó XIV ho formula com a protecció de la dignitat humana; el conferenciant participant ho formula com a decreixement amb justícia global. |
-| 11 | **La llengua és infraestructura sobirana** — una IA construïda sobre paradigmes lingüístics no-natius exporta estructures cognitives i epistemològiques alienes. No és un problema de traducció sinó de cognició: llengues com el telugu no tenen les mateixes categories gramaticals que l'anglès. La sobirania tecnològica que ignora la sobirania lingüística és una sobirania incompleta. (Chandra) |
-| 12 | **La fungibilitat del poder explica per què la dependència d'infraestructura importa tant** — la dependència en qualsevol dels quatre nivells (hardware, software, cognició, governança) es converteix en palanca de pressió en tots els altres. Un cable submarí tallat no és només un problema tècnic; és un instrument de coerció diplomàtica. Una dependència de cloud no és només logística; és cessió de sobirania de dades, cognitiva i de governança. (Rocha) |
-| 13 | **Els EUA no estan al podi de la sobirania digital** — dominen la infraestructura i el software globals, però fallen en governança perquè el capital privat hegemònic no pot ser regulat des de dins del sistema que l'ha creat. La seva fortalesa en els nivells 1-3 coexisteix amb una feblesa estructural en el nivell 4. Paradoxalment, el país més poderós tecnològicament és menys sobirà que la Xina o la UE en termes de control efectiu sobre la seva pròpia tecnologia. (Rocha, *Digital Sovereignty Index* v1.0) |
+<table style="border-collapse: collapse; text-align: left;">
+  <thead>
+    <tr>
+      <th style="border: 1px solid black; padding: 6px 10px;">#</th>
+      <th style="border: 1px solid black; padding: 6px 10px;">Insight</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">1</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>Tech i geopolítica estan fusionades</strong> — analitzar-les per separat és un error estructural. La revolució de la IA neix dins del canvi geopolític, no en paral·lel.</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">2</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>Les dades no són una metàfora de l'or</strong> — literalment són valor, i les Big Tech intencionadament les amaguen dels seus balanços per ocultar l'escala de l'extracció global.</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">3</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>L'espai digital = l'espai físic</strong> — quan un país no pot regular el seu espai digital, l'espai físic protesta. (Bangladesh, 2024).</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">4</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>El model xinès és una tercera via</strong>, no "capitalisme d'estat": propietat col·lectiva de la terra + obligacions socials integrades a les empreses + governança local participativa.</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">5</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>Ara Occident també és colonitzat</strong> — això crea noves possibilitats de solidaritat Nord-Sud que no existien quan només el Sud Global estava afectat.</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">6</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>El binari (Big Tech EUA o Xina) és una trampa</strong> — la sobirania real s'ha de construir localment, a escala de ciutat/comunitat, perquè els estats sols no ho faran.</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">7</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>Els límits ecològics estan absents</strong> de tots els marcs presentats — un punt cec estructural en tota l'anàlisi. El decreixement és inevitable per límits planetaris; ignorar-ho invalida les alternatives proposades.</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">8</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>El doble ressò eclesial confirma l'escala del moment</strong> — el 1891 Lleó XIII responia a la revolució industrial amb <em>Rerum Novarum</em> (tercera via entre capitalisme i socialisme); el 2026 Lleó XIV respon a la IA amb <em>Magnifica Humanitas</em> (preservació de la dignitat humana). La mateixa institució, el mateix gest, cent trenta-cinc anys després.</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">9</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>La propietat material és la precondició de la sobirania digital</strong> — el model xinès funciona perquè l'estat és literalment propietari del substrat material: la terra col·lectiva fa possibles les obligacions socials de les empreses i la governança participativa. El mateix principi s'aplica a l'escala digital: cables submarines i data centers són la "terra" de l'economia de dades. Occident no pot replicar el model sense abandonar els valors de propietat privada.</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">10</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>Sobirania sense béns comuns és la Lògica del Bosc Fosc</strong> — la sobirania tecnològica pensada únicament en termes d'estats que competeixen entre ells (EUA vs. Xina vs. BRICS) reprodueix exactament la dinàmica que Cixin Liu descriu al <em>Bosc Fosc</em>: l'otrament de l'altre com a estratègia de supervivència. La sobirania real ha d'incloure el mutualisme, la col·laboració i la protecció dels béns comuns — inclosos els ecològics. Lleó XIV ho formula com a protecció de la dignitat humana; el conferenciant participant ho formula com a decreixement amb justícia global.</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">11</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>La llengua és infraestructura sobirana</strong> — una IA construïda sobre paradigmes lingüístics no-natius exporta estructures cognitives i epistemològiques alienes. No és un problema de traducció sinó de cognició: llengues com el telugu no tenen les mateixes categories gramaticals que l'anglès. La sobirania tecnològica que ignora la sobirania lingüística és una sobirania incompleta. (Chandra)</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">12</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>La fungibilitat del poder explica per què la dependència d'infraestructura importa tant</strong> — la dependència en qualsevol dels quatre nivells (hardware, software, cognició, governança) es converteix en palanca de pressió en tots els altres. Un cable submarí tallat no és només un problema tècnic; és un instrument de coerció diplomàtica. Una dependència de cloud no és només logística; és cessió de sobirania de dades, cognitiva i de governança. (Rocha)</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 6px 10px;">13</td>
+      <td style="border: 1px solid black; padding: 6px 10px;"><strong>Els EUA no estan al podi de la sobirania digital</strong> — dominen la infraestructura i el software globals, però fallen en governança perquè el capital privat hegemònic no pot ser regulat des de dins del sistema que l'ha creat. La seva fortalesa en els nivells 1-3 coexisteix amb una feblesa estructural en el nivell 4. Paradoxalment, el país més poderós tecnològicament és menys sobirà que la Xina o la UE en termes de control efectiu sobre la seva pròpia tecnologia. (Rocha, <em>Digital Sovereignty Index</em> v1.0)</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
