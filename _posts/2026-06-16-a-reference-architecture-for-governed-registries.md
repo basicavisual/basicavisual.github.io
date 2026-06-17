@@ -1,12 +1,12 @@
 ---
-title:  "A Reference Architecture for Governed Registries: What Barcelona's Padró Teaches Us"
+title:  "Describing a Registries Reference Architecture for Governed Registries: Using Barcelona's Padró"
 date:   2026-06-16 00:00:00 -0600
 category: GovStack
 image: assets/images/covers/jan-antonin-kolar-lRoX0shwjUQ-unsplash.jpg
 image-alt: Photo by <a href="https://unsplash.com/@jankolar?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Jan Antonin Kolar</a> on <a href="https://unsplash.com/photos/brown-wooden-drawer-lRoX0shwjUQ?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags: referencearchitecture registries digitalid govstack
 description: |
-  A registry is rarely useful on its own. Using Barcelona's resident register as a worked example, this post introduces the idea of a Reference Architecture for governed registries — a way to name the legal, organisational, semantic, technical and infrastructure parts that have to work together around a registry.
+  A registry is rarely useful on its own. Using Barcelona's resident registry as a worked example, this post introduces the idea of a Reference Architecture for governed registries — a way to name the legal, organisational, semantic, technical and infrastructure parts that have to work together around a registry.
 ---
 
 {% include components/panel.html type="info" title="This post is written as part of ongoing discussions at [GovStack Working Groups](https://govstack.global/govstack-technical-community/)." content="Credit given to participants in **Registries and Registration WG**, **Cross Functional ID WG** and **Architecture WG**; Individual people I would like to name, that have collaborated in these discussions are: David Higgins, Kristo Vaher, Mikael Linden, Yuliia Kravchenko, Sebastian Leidig, Xilene Siqueiro, Jeremi Joslin, Aleksander Reitsakas" %}
