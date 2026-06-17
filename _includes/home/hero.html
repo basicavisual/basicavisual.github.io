@@ -5,7 +5,7 @@
         <h5 class="site-tagline">Tecnología cívica, política digital, datos abiertos</h5>
       </div>
       {% if site.data.navigation %}
-      <nav class="nav float-right">
+      <nav class="nav float-none md:float-right flex flex-wrap justify-center gap-x-4 md:block">
         {% for item in site.data.navigation %}
           <a class="nav-item {% if page.url == item.url %}active{% endif %} font-bold" href="{{ item.url | relative_url }}">
             {{ item.title }}

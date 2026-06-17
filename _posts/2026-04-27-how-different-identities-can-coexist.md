@@ -9,12 +9,12 @@ description: |
   This real-life use case documents how different digital identities can co-exist in a government ecosystem and be applied to the same government procedure.
 ---
 
-{% include components/panel.html type="warning" title="This is a post awaiting validation. I am actively looking for feedback from people that understand about digital signatures or the spanish legal instruments that allow them. If you want to provide feedback, write me at ali @ basicavisual.io" %}
+{% include components/panel.html type="info" title="See the latest iteration on this post [here](/a-reference-architecture-for-governed-registries)" %}
 
 
 ## Context
 
-In [GovStack](https://govstack.global/) we tend to assume the [Identity Building Block](https://specs.govstack.global/) (ID BB) is implemented only once per country. However, governments may find themselves with more than one digital identity system in operation — sometimes several, at different levels of jurisdiction and with different technical architectures. Rather than prescribing unification as a necessary condition for a healthy digital identity environment, this real-life use case documents how different digital identities can co-exist in a government ecosystem and be applied to the same government procedure.
+At [GovStack](https://govstack.global/) we tend to assume the [Identity Building Block](https://specs.govstack.global/) (ID BB) is implemented only once per country. However, governments may find themselves with more than one digital identity system in operation — sometimes several, at different levels of jurisdiction and with different technical architectures. Rather than prescribing unification as a necessary condition for a healthy digital identity environment, this real-life use case documents how different digital identities can co-exist in a government ecosystem and be applied to the same government procedure.
 
 This use case documents the **Padró Municipal d'Habitants** (Municipal Register of Residents) in Barcelona, Spain[^ajuntament-padro]. This is a registry maintained by the Ajuntament de Barcelona, compulsory for everyone living in the city, and that enables access to certain rights such as **public healthcare** or **basic schooling** for children. For people with European Citizenship, it enables the right to vote in local elections for citizens of the countries with which Spain has sign a reciprocity agreement. This procedure while local, is supported by national legislation and has equivalent registries on other municipalities; however, since Barcelona's procedures are highly digitized, residents can submit their paperwork online, crediting their identity using at least four distinct digital identity systems, spanning national and regional (Catalan) levels of government. 
 
@@ -43,11 +43,8 @@ The padrón system achieves its national validity through a combination of legis
 **Legal framework:**
 
 - **Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (LBRL)** establishes the padrón as a mandatory municipal register (Article 15) and defines the data held (Article 16). Crucially, Article 17 gives the **Instituto Nacional de Estadística (INE)** the role of coordinating and unifying all municipal padrones at the national level, resolving duplicities and maintaining an authoritative national record. This single law transforms what would otherwise be a fragmented collection of local registers into a unified national infrastructure.[^ley-lbrl]
-
 - **Ley 4/1996, de 10 de enero**, which modified the LBRL, introduced the modern *padrón continuo* — a permanently maintained, computer-based register that replaced the previous system of 5-year census renewals. This reform made the padrón a living database rather than a periodic snapshot, and established the current model of automatic coordination with the INE.[^ley-padron-1996]
-
 - **Real Decreto 1690/1986** (modified by **Real Decreto 2612/1996** and most recently by **Real Decreto 141/2024, de 6 de febrero**) provides the implementing regulations. Notably, Real Decreto 141/2024 updated the data transmission schedule to require real-time updates from municipalities to the INE, replacing the previous monthly batch-update model. This ensures the national record is always current.[^rd-padron-2024]
-
 - **Real Decreto 523/2015** eliminated the requirement to obtain certain certificates in person, opening the door to digital delivery of empadronamiento certificates.
 
 **How coordination works in practice:**
@@ -67,11 +64,8 @@ Barcelona's Seu Electrònica ([https://seuelectronica.ajuntament.barcelona.cat](
 The coexistence of four distinct digital identity systems is not the result of deliberate planning but of the layered constitutional, jurisdictional, and historical context of Spain:
 
 1. **Constitutional asymmetry**: Spain is a state of autonomous communities. Catalonia has broad self-governance powers, including in e-government, leading the Generalitat de Catalunya to develop its own identity infrastructure rather than rely solely on the national state. The same pattern exists in other communities (País Vasco, Comunidad Valenciana, etc.).
-
 2. **Historical sequencing**: The DNIe predates Cl@ve by nearly a decade. When Cl@ve was created (2014), it was explicitly designed as a *broker* to wrap and unify existing credentials — including the DNIe — rather than replace them. The FNMT certificate is older still, and was the primary credential for interacting with the national Tax Agency and Social Security long before either Cl@ve or the modern DNIe existed.
-
 3. **Functional differentiation**: Each system was designed for a different primary purpose. The DNIe is a physical identity document with embedded cryptographic hardware. The FNMT certificate is a software certificate enabling qualified electronic signatures. Cl@ve is an authentication broker simplifying access for citizens who do not have — or cannot use — hardware credentials. idCAT Mòbil targets mobile-only users within Catalonia.
-
 4. **Institutional ownership**: Each system belongs to a different issuing authority with different governance, legal mandates, and user populations.
 
 ### Cl@ve — The National Identity Broker
@@ -180,11 +174,8 @@ The Spanish case sits closer to the multi-dimensional end: there is no single ma
 Each identity system derives its institutional trustworthiness from a specific legal anchor that connects technical operations to enforceable rights and obligations:
 
 - **DNIe**: The legal obligation of citizens to hold a DNI (Ley Orgánica 1/1992; Ley Orgánica 4/2015) creates a foundational identity record that the chip merely extends into the digital domain. The State's certificate policy (Declaración de Prácticas de Certificación, DPC) is the legal document governing how DNIe certificates are issued and trusted.
-
 - **Cl@ve**: The Council of Ministers agreement (*Orden PRE/1838/2014*) established Cl@ve as a shared platform service — giving it legal status as part of Spain's administrative infrastructure, obligating other public bodies to accept it.
-
 - **FNMT-RCM**: As a QTSP under eIDAS, FNMT is subject to mandatory audit, supervision, and liability requirements. Its certificates carry the presumption of legal validity under EU and Spanish law. The *Ley 6/2020* defines the liability regime and supervision framework.
-
 - **idCAT Mòbil**: Its trust derives from the Consorci AOC's status as a public body jointly owned by Catalan administrations, and from the *Protocol d'Identificació i Signatura Electrònica de Catalunya*, which defines the conditions under which idCAT Mòbil is accepted within the Catalan public sector.
 
 ---

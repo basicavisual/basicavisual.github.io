@@ -8,8 +8,10 @@ module.exports = {
     './*.html',
   ],
   theme: {
-    theme: {
-      extend: {},
+    extend: {
+      maxWidth: {
+        prose: '75ch',
+      },
     },
   },
   plugins: []

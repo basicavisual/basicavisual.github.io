@@ -7,7 +7,7 @@ layout: default
      {% include components/blog-hero.html image=page.image title=page.title %}
     {% endif %}
     <div class="post-body-shell max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 lg:flex lg:items-start lg:gap-10">
-      <div class="post-content max-w-prose mx-auto lg:mx-0 lg:flex-1" data-post-content>
+      <div class="post-content lg:max-w-prose mx-auto lg:mx-0 lg:flex-1" data-post-content>
       {{ content | markdownify}}
       </div>
       {% include components/post-toc.html %}
@@ -26,37 +26,36 @@ layout: default
     </nav>
     {% endif %} -->
   </article>
-  <div class="max-w-prose mx-auto mb-14">
+  <div class="max-w-6xl mx-auto mb-14 p-4">
 
     <div class="mt-12 pt-8 border-t border-gray-200 text-sm" aria-label="Navegación entre artículos">
       <h2 class="mb-6 text-xs font-semibold uppercase tracking-wide text-gray-500 mx-0">Otros artículos</h2>
-      <div class="flex justify-between gap-6 items-start mt-2">
+      <div class="flex flex-col sm:flex-row sm:justify-between gap-10 sm:items-start mt-2">
+        {% if page.next %}
+        <a class="next post-next flex flex-1 items-start justify-start text-gray-900 hover:underline" href="{{ page.next.url | relative_url }}">
+          <div class="flex flex-col">
+            <span class="text-xs uppercase tracking-wide text-gray-500 mb-2">Siguiente artículo</span>
+            <span class="text-lg">{{ page.next.title | markdownify | strip_html }}</span>
+          </div>
+        </a>
+        {% else %}
+        <span class="next post-next flex flex-1 items-start justify-start opacity-50 cursor-default pointer-events-none">
+          <span class="text-xs uppercase tracking-wide text-gray-500">Siguiente artículo</span>
+        </span>
+        {% endif %}
+
         {% if page.previous %}
-        <a class="prev post-prev flex flex-1 items-start justify-start text-gray-900 hover:underline" href="{{ page.previous.url | relative_url }}">
-        <div class="flex flex-col">
-          <span class="text-xs uppercase tracking-wide text-gray-500 mb-4">Artículo anterior</span>
-          <span class="text-lg">{{ page.previous.title | markdownify | strip_html }}</span>
-        </div>
-      </a>
-      {% else %}
-      <span class="prev post-prev flex flex-1 items-start justify-start opacity-50 cursor-default pointer-events-none">
-        <span class="text-xs uppercase tracking-wide text-gray-500">Artículo anterior</span>
-      </span>
-      {% endif %}
-      
-      {% if page.next %}
-      <a class="next post-next flex flex-1 items-start justify-end text-gray-900 hover:underline" href="{{ page.next.url | relative_url }}">
-        <div class="flex flex-col text-right">
-          <span class="text-xs uppercase tracking-wide text-gray-500 mb-0.5">Siguiente artículo</span>
-          <span class="text-lg">{{ page.next.title | markdownify | strip_html }}</span>
-        </div>
-        
-      </a>
-      {% else %}
-      <span class="next post-next flex flex-1 items-start justify-end opacity-50 cursor-default pointer-events-none">
-        <span class="text-xs uppercase tracking-wide text-gray-500">Siguiente artículo</span>
-      </span>
-      {% endif %}
+        <a class="prev post-prev flex flex-1 items-start sm:justify-end text-gray-900 hover:underline" href="{{ page.previous.url | relative_url }}">
+          <div class="flex flex-col sm:text-right">
+            <span class="text-xs uppercase tracking-wide text-gray-500 mb-2">Artículo anterior</span>
+            <span class="text-lg">{{ page.previous.title | markdownify | strip_html }}</span>
+          </div>
+        </a>
+        {% else %}
+        <span class="prev post-prev flex flex-1 items-start sm:justify-end opacity-50 cursor-default pointer-events-none">
+          <span class="text-xs uppercase tracking-wide text-gray-500">Artículo anterior</span>
+        </span>
+        {% endif %}
     </div>
   </div>
   </div>
