@@ -1,7 +1,17 @@
+---
+title:  "Making soup with git: Learning contributor's etiquette on developer projects"
+date:   2026-12-04 00:00:00 +0100
+category: Git
+image: assets/images/covers/valeriya-soup.jpg
+image-alt: "A picture of soup by Valeria Boltneva from Pexels: https://www.pexels.com/photo/photo-of-variety-of-dishes-standing-on-the-table-26582556/"
+tags: git contributing
+description: |
+  Contributor's etiquette when using git explained with soup.
+---
+
 In this express guide I will explain contributor etiquette so that you can become a contributor to a git repository.
 
 As you should know, if you are reading this post, git is a versioning system primarily used for code, so that people building software can easily track what has changed accross updates. If you don't this is not the post for you. I recommend you start on Baeldung's [Git Guide for Begginers](https://www.baeldung.com/ops/git-guide). 
-
 
 You should already know how to do the following:
 
