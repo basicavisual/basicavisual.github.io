@@ -24,7 +24,7 @@ jobs:
       - name: Install Node (for Tailwind/PostCSS)
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: Install JS dependencies
         run: |
@@ -38,6 +38,13 @@ jobs:
         run: |
           bundle install
           bundle exec jekyll build
+
+      - name: Check CSS was compiled
+        run: |
+          if grep -q '@import "tailwindcss"' _site/assets/css/main.css; then
+            echo "main.css was not processed by PostCSS/Tailwind" >&2
+            exit 1
+          fi
 
       - name: Deploy to gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
