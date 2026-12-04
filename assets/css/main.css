@@ -2,7 +2,11 @@
 ---
 
 @import "tailwindcss";
-@config "../../tailwind.config.js";
+
+/* Unlayered so it beats Tailwind's built-in max-w-prose (65ch) */
+.max-w-prose {
+  max-width: 75ch;
+}
 
 @layer base {
   article.post a {
