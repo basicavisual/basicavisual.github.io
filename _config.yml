@@ -40,7 +40,7 @@ permalink: /:slug
 card-image: assets/images/tw-card.png
 plugins:
   - jekyll-feed
-  - jekyll-postcss
+  - jekyll-postcss-v2
   - jekyll-sitemap
   - jekyll-paginate
   - jekyll-seo-tag
@@ -52,7 +52,6 @@ sass:
     - _sass
     - node_modules
     
-include: ["node_modules/tailwindcss"]
 
 defaults:
   - 
@@ -60,7 +59,6 @@ defaults:
      path: _posts
     values:
       layout: post
-
 
 postcss:
   cache: false

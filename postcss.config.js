@@ -2,7 +2,7 @@
 module.exports = {
   parser: 'postcss-scss',
   plugins: [
-    require('postcss-import'),
+    require('postcss-scss'),
     require('tailwindcss'),
     require('autoprefixer'),
     ...(process.env.JEKYLL_ENV == "production"
