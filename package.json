@@ -5,10 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build:css": "postcss assets/css/tailwind.css -o assets/css/main.css",
-    "watch:css": "postcss assets/css/tailwind.css -o assets/css/main.css --watch",
-    "dev": "pnpm run watch:css & bundle exec jekyll serve",
-    "build": "pnpm run build:css && JEKYLL_ENV=production bundle exec jekyll build"
+    "dev": "bundle exec jekyll serve",
+    "build": "JEKYLL_ENV=production bundle exec jekyll build"
   },
   "keywords": [],
   "author": "",

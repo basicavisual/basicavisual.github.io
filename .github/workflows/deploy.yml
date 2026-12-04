@@ -32,12 +32,6 @@ jobs:
             npm install
           fi
 
-      - name: Build assets (Tailwind/PostCSS)
-        run: |
-          if [ -f package.json ]; then
-            npm run build || npm run prod || true
-          fi
-
       - name: Build Jekyll site
         env:
           JEKYLL_ENV: production
