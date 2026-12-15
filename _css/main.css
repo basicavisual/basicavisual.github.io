@@ -1,6 +1,3 @@
----
----
-
 @import "tailwindcss";
 @import "./external-link.css";
 /* Unlayered so it beats Tailwind's built-in max-w-prose (65ch) */

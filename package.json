@@ -4,9 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "bundle exec jekyll serve",
-    "build": "JEKYLL_ENV=production bundle exec jekyll build"
+    "build:css": "postcss _css/main.css -o assets/css/main.css",
+    "watch:css": "postcss _css/main.css -o assets/css/main.css --watch",
+    "dev": "pnpm run build:css && concurrently -k -n css,jekyll \"pnpm run watch:css\" \"bundle exec jekyll serve\"",
+    "build": "NODE_ENV=production pnpm run build:css && JEKYLL_ENV=production bundle exec jekyll build"
   },
   "keywords": [],
   "author": "",
@@ -18,7 +19,8 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
     "autoprefixer": "^10.6.1",
-    "postcss": "^8.5.30",
+    "concurrently": "^10.1.0",
     "tailwindcss": "^4.3.3"
-  }
+  },
+  "packageManager": "pnpm@12.14.0"
 }

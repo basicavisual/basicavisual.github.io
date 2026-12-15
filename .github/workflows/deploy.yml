@@ -21,28 +21,32 @@ jobs:
         with:
           bundler-cache: true
 
+      - name: Set up pnpm
+        # Version comes from "packageManager" in package.json
+        uses: pnpm/action-setup@v4
+
       - name: Install Node (for Tailwind/PostCSS)
         uses: actions/setup-node@v4
         with:
           node-version: '24'
+          cache: pnpm
 
       - name: Install JS dependencies
-        run: |
-          if [ -f package.json ]; then
-            npm install
-          fi
+        run: pnpm install --frozen-lockfile
 
-      - name: Build Jekyll site
-        env:
-          JEKYLL_ENV: production
-        run: |
-          bundle install
-          bundle exec jekyll build
+      # Builds _css/ -> assets/css/main.css with Tailwind, then runs Jekyll
+      - name: Build site
+        run: pnpm run build
 
       - name: Check CSS was compiled
         run: |
-          if grep -q '@import "tailwindcss"' _site/assets/css/main.css; then
-            echo "main.css was not processed by PostCSS/Tailwind" >&2
+          css=_site/assets/css/main.css
+          if [ ! -s "$css" ]; then
+            echo "$css is missing or empty" >&2
+            exit 1
+          fi
+          if grep -q '@import' "$css"; then
+            echo "$css still contains @import: Tailwind did not process it" >&2
             exit 1
           fi
 
