@@ -25,7 +25,7 @@ jobs:
         # Version comes from "packageManager" in package.json
         uses: pnpm/action-setup@v4
 
-      - name: Install Node (for Tailwind/PostCSS)
+      - name: Install Node (for Tailwind)
         uses: actions/setup-node@v4
         with:
           node-version: '24'

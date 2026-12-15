@@ -4,23 +4,18 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build:css": "postcss _css/main.css -o assets/css/main.css",
-    "watch:css": "postcss _css/main.css -o assets/css/main.css --watch",
+    "build:css": "tailwindcss -i _css/main.css -o assets/css/main.css",
+    "watch:css": "tailwindcss -i _css/main.css -o assets/css/main.css --watch=always",
     "dev": "pnpm run build:css && concurrently -k -n css,jekyll \"pnpm run watch:css\" \"bundle exec jekyll serve\"",
-    "build": "NODE_ENV=production pnpm run build:css && JEKYLL_ENV=production bundle exec jekyll build"
+    "build": "pnpm run build:css --minify && JEKYLL_ENV=production bundle exec jekyll build"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "dependencies": {
-    "postcss-cli": "^12.0.0",
-    "postcss-scss": "^4.0.9"
-  },
+  "packageManager": "pnpm@12.14.0",
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.3.3",
-    "autoprefixer": "^10.6.1",
+    "@tailwindcss/cli": "^4.3.5",
     "concurrently": "^10.1.0",
-    "tailwindcss": "^4.3.3"
-  },
-  "packageManager": "pnpm@12.14.0"
+    "tailwindcss": "^4.3.5"
+  }
 }
