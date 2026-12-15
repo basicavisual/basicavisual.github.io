@@ -1,15 +1,19 @@
 ---
-title:  "Describing a Registries Reference Architecture for Governed Registries: Using Barcelona's Padró"
+title:  "How Databases Become Registries: An illustrated case using Spain's residents registry"
 date:   2026-06-16 00:00:00 -0600
-category: GovStack
+category: Registries
 image: assets/images/covers/jan-antonin-kolar-lRoX0shwjUQ-unsplash.jpg
 image-alt: Photo by <a href="https://unsplash.com/@jankolar?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Jan Antonin Kolar</a> on <a href="https://unsplash.com/photos/brown-wooden-drawer-lRoX0shwjUQ?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-tags: referencearchitecture registries digitalid govstack
+tags: registries digital government
 description: |
-  A registry is rarely useful on its own. Using Barcelona's resident registry as a worked example, this post introduces the idea of a Reference Architecture for governed registries — a way to name the legal, organisational, semantic, technical and infrastructure parts that have to work together around a registry.
+  todo: complete this
 ---
 
 {% include components/panel.html type="info" title="This post is written as part of ongoing discussions at [GovStack Working Groups](https://govstack.global/govstack-technical-community/)." content="Credit given to participants in **Registries and Registration WG**, **Cross Functional ID WG** and **Architecture WG**; Individual people I would like to name, that have collaborated in these discussions are: David Higgins, Kristo Vaher, Mikael Linden, Yuliia Kravchenko, Sebastian Leidig, Xilene Siqueiro, Jeremi Joslin, Aleksander Reitsakas" %}
+
+Everything that encodes who we are in front of a public institution hopefully lives on a database. GovStack's specification for Registries Building Block is defined as providing "services to other Building Blocks and to external systems, to store and manage data/claims on any entity (persons, places, and things) in forms of uniquely identiﬁable records in a database."
+
+
 
 ## Whole-of-Government requires more than Building Blocks
 

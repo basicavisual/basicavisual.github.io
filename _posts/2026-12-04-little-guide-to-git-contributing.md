@@ -23,6 +23,8 @@ This post if for people who are already working with others using git tracked co
 
 ## Branches, Commits, and Pull Requests in a nutshell
 
+Branches, commits and pull requests are the building blocks of code collaboration. They are git's and git repositories' ways for people to write changes which can be understood into the future.
+
 To follow this post I am assuming you already have cloned your repository to your local computer using `git clone <url>`[^cloning-a-repo] and you navigate to it using the command line and by opening your code editor from it (ex: navigate to the folder on the terminal and use `code .` if using VS Code or whichever the command for your code editor).
 
 So might think you can just do some changes and submit them, but that is the equivalent of putting your favorite spices on the communal soup pot without asking and expecting everyone will be happy about it. This is where developer etiquette comes in. I'll give you a brief about Git Flow, a contribution etiquette guide that most developers are familiar with. 
