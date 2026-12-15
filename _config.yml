@@ -44,14 +44,10 @@ plugins:
   - jekyll-sitemap
   - jekyll-paginate
   - jekyll-seo-tag
+  - jekyll-target-blank
 
-sass:
-  sass_dir: assets/css
-  style: :nested
-  load_paths:
-    - _sass
-    - node_modules
-    
+target-blank:
+    add_css_classes: ext-link
 
 defaults:
   - 
