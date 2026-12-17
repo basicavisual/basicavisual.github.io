@@ -1,0 +1,68 @@
+# Settings and short lists for the CV page (/cv/).
+# Longer entries (jobs, volunteering, studies) live in the _cv/ collection, one file each:
+#
+#   ---
+#   section: experience        # a key from `sections` below
+#   title: Role or degree
+#   organization: Where
+#   link: https://...          # optional, links the organization
+#   location: City             # optional
+#   start: "2024-12"           # optional; "YYYY" or "YYYY-MM", always quoted
+#   end: "2025-03"             # optional; leave out for "Present", same as start for a single date
+#   ---
+#   Markdown description (optional).
+#
+# Entries are sorted by start date, newest first; undated entries go last.
+
+name: Alejandra González-García
+location: Barcelona, Spain
+linkedin: https://www.linkedin.com/in/alejandra-gonzalez-garc%C3%ADa-41221633/
+# Optional: path to a downloadable copy, e.g. /assets/files/cv.pdf
+download:
+
+# Sections shown on the page, in this order.
+# Each entry in _cv/ picks one with `section: <key>`.
+sections:
+  - key: experience
+    title: Professional experience
+  - key: volunteer
+    title: Volunteer work
+  - key: education
+    title: Education
+
+# Shown after the sections.
+skills:
+  - title: Technical skills
+    items:
+      - Back-end development (Ruby, Python)
+      - Front-end development (JavaScript)
+      - Open data standards
+      - SQL databases
+      - REST APIs
+      - JSON Schema
+      - Data ontologies
+      - Data ETL
+      - Git, GitHub, GitLab
+      - GitBook
+      - Design thinking
+      - Scrum and Agile
+  - title: Soft skills
+    items:
+      - FLOSS community organizing
+      - Documentation
+      - Systemic thinking
+      - Computational thinking
+      - Public policy
+      - Open source and Digital Public Goods
+
+languages:
+  - language: Spanish
+    level: Native
+  - language: English
+    level: Advanced (TOEFL iBT 113/120)
+  - language: Portuguese
+    level: Advanced (7 years of work experience)
+  - language: French
+    level: Intermediate (4 years of work experience)
+  - language: Catalan
+    level: Intermediate

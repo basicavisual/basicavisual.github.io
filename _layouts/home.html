@@ -4,6 +4,12 @@ layout: default
 
 {% include home/hero.html %}
 
+<div class="container mx-auto px-5 pt-5 max-w-8xl flex justify-end">
+  <a href="{{ '/cv/' | relative_url }}" class="inline-block rounded-lg bg-slate-900 px-5 py-2 font-bold text-white hover:bg-slate-700 transition-colors">
+    About me
+  </a>
+</div>
+
 {{content}}
 <section id="articles">
   <div class="container mx-auto p-5 max-w-8xl">

@@ -1,0 +1,12 @@
+{%- comment -%}
+  Formats a CV date string: "2024-12" -> "Dec 2024", "2019" -> "2019".
+  Usage: {% include cv-date.html date=entry.start %}
+{%- endcomment -%}
+{%- assign parts = include.date | split: "-" -%}
+{%- if parts.size > 1 -%}
+  {%- assign months = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," -%}
+  {%- assign m = parts[1] | plus: 0 | minus: 1 -%}
+  {{ months[m] }} {{ parts[0] }}
+{%- else -%}
+  {{ parts[0] }}
+{%- endif -%}

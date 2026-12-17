@@ -1,0 +1,62 @@
+---
+layout: default
+---
+{%- assign cv = site.data.cv -%}
+<main>
+  <article class="post cv max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <header class="mb-10">
+      <h1 class="text-3xl sm:text-4xl font-bold">{{ cv.name | default: page.title }}</h1>
+      <p class="text-gray-600 mt-2">
+        {%- if cv.location %}{{ cv.location }}{% endif -%}
+        {%- if cv.linkedin %} · <a href="{{ cv.linkedin }}">LinkedIn</a>{% endif -%}
+        {%- if cv.download %} · <a href="{{ cv.download | relative_url }}">Download</a>{% endif -%}
+      </p>
+    </header>
+
+    <div class="post-content">
+      {{ content }}
+    </div>
+
+    {%- for section in cv.sections %}
+      {%- assign entries = site.cv | where: "section", section.key -%}
+      {%- if entries.size > 0 %}
+      {%- comment -%} Dated entries newest first; undated ones after them. {%- endcomment -%}
+      {%- assign dated = entries | where_exp: "e", "e.start" | sort: "start" | reverse -%}
+      {%- assign undated = entries | where_exp: "e", "e.start == nil" -%}
+    <section class="mt-12" id="{{ section.key }}">
+      <h2 class="text-xs! font-semibold uppercase tracking-wide text-gray-500 mb-2">{{ section.title }}</h2>
+      <ol class="list-none p-0">
+        {%- for entry in dated %}{% include cv-entry.html entry=entry %}{% endfor -%}
+        {%- for entry in undated %}{% include cv-entry.html entry=entry %}{% endfor %}
+      </ol>
+    </section>
+      {%- endif %}
+    {%- endfor %}
+
+    {%- if cv.skills or cv.languages %}
+    <section class="mt-12 grid gap-10 sm:grid-cols-2" id="skills">
+      {%- for group in cv.skills %}
+      <div>
+        <h2 class="text-xs! font-semibold uppercase tracking-wide text-gray-500 mb-3">{{ group.title }}</h2>
+        <ul class="flex flex-wrap gap-2">
+          {%- for item in group.items %}
+          <li class="text-sm border border-gray-300 rounded-full px-3 py-1">{{ item }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endfor %}
+      {%- if cv.languages %}
+      <div>
+        <h2 class="text-xs! font-semibold uppercase tracking-wide text-gray-500 mb-3">Languages</h2>
+        <dl class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-base">
+          {%- for l in cv.languages %}
+          <dt class="font-semibold">{{ l.language }}</dt>
+          <dd class="text-gray-700">{{ l.level }}</dd>
+          {%- endfor %}
+        </dl>
+      </div>
+      {%- endif %}
+    </section>
+    {%- endif %}
+  </article>
+</main>

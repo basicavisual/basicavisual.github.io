@@ -8,3 +8,4 @@ _drafts
 .release-log.md
 # Built from _css/ by Tailwind (pnpm run build:css)
 assets/css/main.css
+projects/
