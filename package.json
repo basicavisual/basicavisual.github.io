@@ -1,0 +1,21 @@
+{
+  "name": "basicavisualblog",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "tailwindcss -i _css/main.css -o assets/css/main.css",
+    "watch:css": "tailwindcss -i _css/main.css -o assets/css/main.css --watch=always",
+    "dev": "pnpm run build:css && concurrently -k -n css,jekyll \"pnpm run watch:css\" \"bundle exec jekyll serve\"",
+    "build": "pnpm run build:css --minify && JEKYLL_ENV=production bundle exec jekyll build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@12.14.0",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "concurrently": "^10.1.0",
+    "tailwindcss": "^4.3.5"
+  }
+}
