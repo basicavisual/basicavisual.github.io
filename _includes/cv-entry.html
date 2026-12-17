@@ -1,0 +1,26 @@
+{%- assign entry = include.entry -%}
+<li class="cv-entry grid gap-1 sm:grid-cols-[9rem_1fr] sm:gap-6 py-6 border-t border-gray-200 first:border-t-0">
+  <p class="cv-dates text-sm! text-gray-500 tabular-nums sm:pt-1">
+    {%- if entry.start -%}
+      {%- include cv-date.html date=entry.start -%}
+      {%- if entry.end != entry.start %} – {% if entry.end %}{% include cv-date.html date=entry.end %}{% else %}Present{% endif %}{% endif -%}
+    {%- endif -%}
+  </p>
+  <div>
+    <h3 class="text-lg! font-bold leading-snug">{{ entry.title }}</h3>
+    <p class="text-base! text-gray-700">
+      {%- if entry.link -%}
+        <a href="{{ entry.link }}">{{ entry.organization }}</a>
+      {%- else -%}
+        {{ entry.organization }}
+      {%- endif -%}
+      {%- if entry.location %} · {{ entry.location }}{% endif -%}
+    </p>
+    {%- assign body = entry.content | strip -%}
+    {%- if body != "" %}
+    <div class="cv-body post-content mt-3">
+      {{ body | markdownify }}
+    </div>
+    {%- endif %}
+  </div>
+</li>
